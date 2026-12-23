@@ -42,7 +42,14 @@ h3{
 }
 
 
-a{
+a
+{
+  text-decoration: none;
+  color: black;
+  
+}
+
+.weppagebutton{
   text-decoration: none;
   margin-inline: 10px;
   color: #8b4df7;
@@ -51,7 +58,7 @@ a{
   border-radius: 13px;
   border-style: outset;
 }
-a:hover {
+.weppagebutton:hover {
   background-color: #8b4df7;
   color: #efe6ff;
   border: 3px solid  #8b4df7;
@@ -78,8 +85,23 @@ outline:2px solid grey;
 outline-style: outset;
 }
 
+.instructions{
+  margin-inline: 50px;
+  color: black;
+}
+.instructions:hover {
+  color: #8b4df7;
+  text-decoration: underline;
+  text-decoration-color: #8b4df7;
 
+}
 
+.instructionimages{
+  width:40%;
+  margin-inline: 25vw;
+  border: 5px outset #d4c5ee;
+  border-radius: 5px;
+}
 /* # used for id */
 
 #Imgarea {
