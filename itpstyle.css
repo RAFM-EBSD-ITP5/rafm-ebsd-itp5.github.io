@@ -9,6 +9,8 @@ body {
   font-family:source serif;
   border-inline: 2px dashed purple;
   border-spacing: 15px;
+	align-items: center;
+  justify-content: center;
 }
 
 
