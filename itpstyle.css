@@ -89,12 +89,11 @@ outline-style: outset;
   margin-inline: 50px;
   color: black;
 }
-.instructions:hover {
+.instructionslink:hover {
   color: #8b4df7;
   text-decoration: underline;
   text-decoration-color: #8b4df7;
 
-}
 
 .instructionimages{
   width:40%;
